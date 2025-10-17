@@ -1,0 +1,17 @@
+{
+    "basePath": "/api",
+    "logging": {
+        "folder": "logs",
+        "combinedLogs": "combinedLogFile.log",
+        "exceptionHandlers": "uncaughtExceptions.log"
+    },
+    "cors": {
+        "origin": "*"
+    },
+    "jwt": {
+        "expiresIn": "4h"
+    },
+    "cookie": {
+        "authName": "auth_template"
+    }
+}
